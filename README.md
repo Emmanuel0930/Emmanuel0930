@@ -63,7 +63,7 @@ I am a Systems Engineering student at **EAFIT University**, based in Medellín, 
 
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=Emmanuel0930&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=E8C547&icon_color=B8502E&text_color=E8E3D5" alt="GitHub statistics" />
 
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Emmanuel0930&layout=compact&theme=github_dark&hide_border=true&title_color=E8C547&text_color=E8E3D5" alt="Most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Emmanuel0930&layout=compact&theme=github_dark&hide_border=true&title_color=E8C547&text_color=E8E3D5&exclude_repo=Multi-Criteria-Decision-Making-Proyect" alt="Most used languages" />
 
 
 <img width="95%" src="https://streak-stats.demolab.com?user=Emmanuel0930&theme=github-dark&hide_border=true&ring=B8502E&fire=E8C547&currStreakLabel=E8C547" alt="GitHub contribution streak" />
