@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=B8502E&center=true&vCenter=true&width=850&height=120&lines=Hello%2C+I'm+Emmanuel+Alvarez;Systems+Engineering+Student;Backend+Developer" alt="Hello, I'm Emmanuel Alvarez. Systems Engineering Student and Backend Developer." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=B8502E&center=true&vCenter=true&width=850&height=120&lines=Hello%2C+I'm+Emmanuel+Alvarez;Systems+Engineering+Student;Always+Seeking+Challenges" alt="Hello, I'm Emmanuel Alvarez. Systems Engineering Student and Backend Developer." />
 </p>
 
 ### Backend Development · Data Engineering · Data Science
@@ -26,7 +26,6 @@ I build backend solutions and scalable data systems focused on turning informati
 
 I am a Systems Engineering student at **EAFIT University**, based in Medellín, Colombia. I have a strong interest in backend development, data engineering, data science, and the architecture behind scalable software systems.
 
-- Backend Developer focused on robust APIs and services.
 - Building experience in end-to-end ETL and ELT architectures.
 - Interested in software architecture, cloud computing, machine learning, and data-driven systems.
 - Motivated by problem solving, continuous learning, and collaborative development.
@@ -40,7 +39,7 @@ I am a Systems Engineering student at **EAFIT University**, based in Medellín, 
 
 ### Programming and Backend
 
-<img src="https://skillicons.dev/icons?i=python,java,js,fastapi,flask,django,nodejs&theme=dark" alt="Programming and backend technologies" />
+<img src="https://skillicons.dev/icons?i=python,java,js,fastapi&theme=dark" alt="Programming and backend technologies" />
 
 ### Data and Cloud
 
@@ -62,11 +61,10 @@ I am a Systems Engineering student at **EAFIT University**, based in Medellín, 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Emmanuel0930&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=E8C547&icon_color=B8502E&text_color=E8E3D5" alt="GitHub statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Emmanuel0930&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=E8C547&icon_color=B8502E&text_color=E8E3D5" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emmanuel0930&layout=compact&theme=github_dark&hide_border=true&title_color=E8C547&text_color=E8E3D5" alt="Most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Emmanuel0930&layout=compact&theme=github_dark&hide_border=true&title_color=E8C547&text_color=E8E3D5" alt="Most used languages" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Emmanuel0930&bg_color=0D1117&color=E8C547&line=B8502E&point=5B7C99&area=true&hide_border=true" alt="GitHub activity graph" />
 
 <img width="95%" src="https://streak-stats.demolab.com?user=Emmanuel0930&theme=github-dark&hide_border=true&ring=B8502E&fire=E8C547&currStreakLabel=E8C547" alt="GitHub contribution streak" />
 
